@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Milwaukee Bucks - NBA Hub</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .team-page {
+      max-width: 900px;
+      margin: 50px auto;
+      padding: 0 20px;
+      text-align: center;
+      line-height: 1.7;
+    }
+
+    .team-page h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+      color: #00471B;
+    }
+
+    .team-page img {
+      width: 100%;
+      max-width: 500px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+    }
+
+    .team-page p {
+      margin-bottom: 20px;
+      font-size: 1.1rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111;
+      color: white;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigacia -->
+  <header class="navbar">
+    <a href="index.html" class="logo"><img src="images/NBAlogo.jpg" alt="NBA Logo"></a>
+    <nav>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li class="dropdown">
+          <a href="javascript:void(0)" id="pagesBtn">Teams ▾</a>
+          <ul class="dropdown-menu" id="dropdownMenu">
+            <li><a href="bucks.html">Milwaukee Bucks</a></li>
+            <li><a href="raptors.html">Toronto Raptors</a></li>
+            <li><a href="lakers.html">Los Angeles Lakers</a></li>
+            <li><a href="warriors.html">Golden State Warriors</a></li>
+          </ul>
+        </li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><button id="darkToggle">🌙</button></li>
+      </ul>
+    </nav>
+    <div class="burger" id="burger"><span></span><span></span><span></span></div>
+  </header>
+
+  <!-- Main content -->
+  <section class="team-page">
+    <h1>Milwaukee Bucks</h1>
+    <img src="images/Bucks.jpg" alt="Milwaukee Bucks">
+    <p><strong>Key Players:</strong> Giannis Antetokounmpo, Jrue Holiday</p>
+    <p>The Milwaukee Bucks are an NBA team based in Milwaukee, Wisconsin. They are known for their strong offense, dominant defense, and championship-winning roster.</p>
+    <p>The team won the NBA Championship in 2021 and has consistently been a top contender in the Eastern Conference. Fans love their fast-paced playing style and star players.</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+  <p class="footer-credit">
+    Made by 
+    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram" class="ig-icon">
+    <a href="https://www.instagram.com/guga.chachanidze" target="_blank" class="instagram-link">Guga Chachanidze</a>
+  </p>
+
+  <p class="footer-tagline">
+    Stay updated with NBA news 🏀🔥
+  </p>
+
+  <nav class="footer-nav">
+    <a href="index.html">Home</a> |
+    <a href="about.html">About</a> |
+    <a href="services.html">Services</a> |
+    <a href="gallery.html">Gallery</a> |
+    <a href="contact.html">Contact</a>
+  </nav>
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

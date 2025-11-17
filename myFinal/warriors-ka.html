@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>გოლდენ სტეიტ ვარიორსი - NBA Hub</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .team-page {
+      max-width: 900px;
+      margin: 50px auto;
+      padding: 0 20px;
+      text-align: center;
+      line-height: 1.7;
+    }
+    .team-page h1 { font-size: 3rem; margin-bottom: 20px; color: #006BB6; }
+    .team-page img {
+      width: 100%; max-width: 500px;
+      border-radius: 12px; margin-bottom: 20px;
+    }
+    footer {
+      text-align: center; padding: 20px;
+      background: #111; color: white; margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigacia -->
+  <header class="navbar">
+    <a href="index-ka.html" class="logo"><img src="images/NBAlogo.jpg" alt="NBA Logo"></a>
+    <nav>
+      <ul class="nav-links" id="nav-links">
+
+        <li><a href="index-ka.html">მთავარი</a></li>
+
+        <li class="dropdown">
+          <a href="javascript:void(0)" id="pagesBtn">თიმები ▾</a>
+          <ul class="dropdown-menu" id="dropdownMenu">
+            <li><a href="bucks-ka.html">მილუოკი ბაქს</a></li>
+            <li><a href="raptors-ka.html">ტორონტო რაპტორსი</a></li>
+            <li><a href="lakers-ka.html">ლოს ანჯელეს ლეიკერსი</a></li>
+            <li><a href="warriors-ka.html">გოლდენ სტეიტ ვარიორსი</a></li>
+          </ul>
+        </li>
+
+        <li><a href="about-ka.html">ჩვენს შესახებ</a></li>
+        <li><a href="contact-ka.html">კონტაქტი</a></li>
+        <li><a href="warriors.html">English</a></li>
+        <li><button id="darkToggle">🌙</button></li>
+
+      </ul>
+    </nav>
+    <div class="burger" id="burger"><span></span><span></span><span></span></div>
+  </header>
+
+  <section class="team-page">
+    <h1>გოლდენ სტეიტ ვარიორსი</h1>
+    <img src="images/GSW.jpg" alt="გოლდენ სტეიტ ვარიორსი">
+    <p><strong>მთავარი მოთამაშეები:</strong> Stephen Curry, Klay Thompson</p>
+    <p>გოლდენ სტეიტ ვარიორსი ცნობილია თავისი რევოლუციური თამაში სამქულიან შეტევაზე, რომელსაც ლიდერობს Stephen Curry.</p>
+    <p>2010-იან წლებში რამდენიმე ჩემპიონატის მოგების შემდეგ, ვარიორსი NBA-ის ერთ-ერთი ყველაზე ძლიერი და გასართობი გუნდი გახდა.</p>
+  </section>
+
+  <footer class="footer">
+    <p class="footer-credit">
+      შექმნილი 
+      <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram" class="ig-icon">
+      <a href="https://www.instagram.com/guga.chachanidze" target="_blank" class="instagram-link">Guga Chachanidze</a>
+    </p>
+
+    <p class="footer-tagline">
+      დარჩი სიახლეებთან ერთად NBA-ს შესახებ 🏀🔥
+    </p>
+
+    <nav class="footer-nav">
+      <a href="index-ka.html">მთავარი</a> |
+      <a href="about-ka.html">ჩვენს შესახებ</a> |
+      <a href="services-ka.html">მომსახურება</a> |
+      <a href="gallery-ka.html">გალერეა</a> |
+      <a href="contact-ka.html">კონტაქტი</a>
+    </nav>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

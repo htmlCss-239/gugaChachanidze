@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ჩვენ შესახებ - NBA Hub</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .about-content {
+      max-width: 900px;
+      margin: 50px auto;
+      padding: 0 20px;
+      line-height: 1.7;
+      text-align: center;
+    }
+
+    .about-content h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: var(--accent);
+    }
+
+    .about-content p {
+      margin-bottom: 20px;
+    }
+
+    .team-section {
+      display: flex;
+      justify-content: center;
+      gap: 50px;
+      flex-wrap: wrap;
+      margin-top: 40px;
+    }
+
+    .team-card {
+      background: #222;
+      color: white;
+      padding: 20px;
+      border-radius: 12px;
+      width: 250px;
+      transition: transform 0.3s;
+    }
+
+    .team-card img {
+      width: 100%;
+      border-radius: 8px;
+      margin-bottom: 15px;
+    }
+
+    .team-card:hover {
+      transform: translateY(-10px);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111;
+      color: white;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigacia -->
+  <header class="navbar">
+    <a href="index-ka.html" class="logo"><img src="images/NBAlogo.jpg" alt="NBA Logo"></a>
+    <nav>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index-ka.html">მთავარი</a></li>
+        <!-- TEAMS DROPDOWN -->
+        <li class="dropdown">
+          <a href="javascript:void(0)" id="pagesBtn">ტიმები ▾</a>
+          <ul class="dropdown-menu" id="dropdownMenu">
+            <li><a href="bucks.html">მილვოკი ბაკს</a></li>
+            <li><a href="raptors.html">ტორონტო რეპტორს</a></li>
+            <li><a href="lakers.html">ლოს ანჯელეს ლეიკერს</a></li>
+            <li><a href="warriors.html">გოლდენ სტეიტ უორიორს</a></li>
+          </ul>
+        </li>
+        <li><a href="about-ka.html">ჩვენ შესახებ</a></li>
+        <li><a href="contact-ka.html">კონტაქტი</a></li>
+        <li><a href="about.html">English</a></li>
+        <li><button id="darkToggle">🌙</button></li>
+      </ul>
+    </nav>
+    <div class="burger" id="burger"><span></span><span></span><span></span></div>
+  </header>
+
+  <!-- Main content -->
+  <section class="about-content">
+    <h1>ჩვენ შესახებ - NBA Hub</h1>
+    <p>NBA Hub არის ვებგვერდი, რომელიც მოგაწვდით უახლეს სიახლეებს, სტატისტიკას და ინფორმაციას NBA-ს შესახებ. ჩვენ გვიყვარს კალათბურთი და მიზნად დავისახეთ მაღალი ხარისხის კონტენტის მიწოდება ფანებისთვის.</p>
+    <p>ჩვენი მისიაა დააკავშიროთ ფანები თავიანთ საყვარელ გუნდებთან და მოთამაშეებთან ინტერაქტიული და მხიარული გზით.</p>
+
+    <h2>გაცნობეთ ჩვენი გამორჩეული გუნდები</h2>
+    <div class="team-section">
+      <div class="team-card">
+        <img src="images/Bucks.jpg" alt="მილვოკი ბაკს">
+        <h3>მილვოკი ბაკს</h3>
+        <p>მილვოკი ბაკსი ცნობილია ძლიერით თავდასხმით და ჩემპიონატზე გამარჯვებული როსტერით.</p>
+      </div>
+      <div class="team-card">
+        <img src="images/Toronto.jpg" alt="ტორონტო რეპტორს">
+        <h3>ტორონტო რეპტორს</h3>
+        <p>ტორონტო რეპტორსს აქვს დინამიური გუნდი, ახალგაზრდა ნიჭით და ენერგიული ფანბაზით.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p class="footer-credit">
+      შექმნილი 
+      <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram" class="ig-icon">
+      <a href="https://www.instagram.com/guga.chachanidze" target="_blank" class="instagram-link">Guga Chachanidze</a>
+    </p>
+
+    <p class="footer-tagline">
+      დარჩი სიახლეებთან ერთად NBA-ს შესახებ 🏀🔥
+    </p>
+
+    <nav class="footer-nav">
+      <a href="index-ka.html">მთავარი</a> |
+      <a href="about-ka.html">ჩვენს შესახებ</a> |
+      <a href="services-ka.html">მომსახურება</a> |
+      <a href="gallery-ka.html">გალერეა</a> |
+      <a href="contact-ka.html">კონტაქტი</a>
+    </nav>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
