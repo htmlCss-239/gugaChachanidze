@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Los Angeles Lakers - NBA Hub</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .team-page {
+      max-width: 900px;
+      margin: 50px auto;
+      padding: 0 20px;
+      text-align: center;
+      line-height: 1.7;
+    }
+    .team-page h1 { font-size: 3rem; margin-bottom: 20px; color: #552583; }
+    .team-page img {
+      width: 100%; max-width: 500px;
+      border-radius: 12px; margin-bottom: 20px;
+    }
+    footer {
+      text-align: center; padding: 20px;
+      background: #111; color: white; margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigacia -->
+  <header class="navbar">
+    <a href="index.html" class="logo"><img src="images/NBAlogo.jpg" alt="NBA Logo"></a>
+    <nav>
+      <ul class="nav-links" id="nav-links">
+
+        <li><a href="index.html">Home</a></li>
+
+        <li class="dropdown">
+          <a href="javascript:void(0)" id="pagesBtn">Teams ▾</a>
+          <ul class="dropdown-menu" id="dropdownMenu">
+            <li><a href="bucks.html">Milwaukee Bucks</a></li>
+            <li><a href="raptors.html">Toronto Raptors</a></li>
+            <li><a href="lakers.html">Los Angeles Lakers</a></li>
+            <li><a href="warriors.html">Golden State Warriors</a></li>
+          </ul>
+        </li>
+
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><button id="darkToggle">🌙</button></li>
+
+      </ul>
+    </nav>
+    <div class="burger" id="burger"><span></span><span></span><span></span></div>
+  </header>
+
+  <section class="team-page">
+    <h1>Los Angeles Lakers</h1>
+    <img src="images/Lakers.jpg" alt="Los Angeles Lakers">
+    <p><strong>Key Players:</strong> LeBron James, Anthony Davis</p>
+    <p>The Los Angeles Lakers are one of the most iconic franchises in NBA history. With multiple championships and legendary players, they remain one of the most popular teams worldwide.</p>
+    <p>The Lakers are known for their star power, strong legacy, and championship ambitions every season.</p>
+  </section>
+
+  <footer class="footer">
+    <p class="footer-credit">
+      შექმნილი 
+      <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram" class="ig-icon">
+      <a href="https://www.instagram.com/guga.chachanidze" target="_blank" class="instagram-link">Guga Chachanidze</a>
+    </p>
+
+    <p class="footer-tagline">
+      დარჩი სიახლეებთან ერთად NBA-ს შესახებ 🏀🔥
+    </p>
+
+    <nav class="footer-nav">
+      <a href="index-ka.html">მთავარი</a> |
+      <a href="about-ka.html">ჩვენს შესახებ</a> |
+      <a href="services-ka.html">მომსახურება</a> |
+      <a href="gallery-ka.html">გალერეა</a> |
+      <a href="contact-ka.html">კონტაქტი</a>
+    </nav>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

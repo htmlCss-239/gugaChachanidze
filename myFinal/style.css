@@ -1,0 +1,459 @@
+/*
+* Prefixed by https://autoprefixer.github.io
+* PostCSS: v8.4.14,
+* Autoprefixer: v10.4.7
+* Browsers: last 4 version
+*/
+
+/* ===== Ferebi ===== */
+:root {
+  --bg-light: #ffffff;
+  --text-light: #FFA500;
+  --bg-dark: #121212;
+  --text-dark: #ffffff;
+  --accent: #ff3c00;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg-light);
+  color: var(--text-light);
+  -webkit-transition: background 0.3s, color 0.3s;
+  -o-transition: background 0.3s, color 0.3s;
+  transition: background 0.3s, color 0.3s;
+}
+
+body.dark-mode {
+  background: var(--bg-dark);
+  color: var(--text-dark);
+}
+
+a { text-decoration: none; color: inherit; }
+button { cursor: pointer; }
+
+/* ===== Navigacia ===== */
+.navbar {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  padding: 15px 30px;
+  background: #111;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo img {   
+  width: 31px;
+  cursor: pointer; 
+}
+
+.nav-links {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 20px;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+
+.nav-links a, .nav-links button {
+  color: white;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: none;
+  border: none;
+  font-size: 16px;
+  -webkit-transition: 0.3s;
+  -o-transition: 0.3s;
+  transition: 0.3s;
+}
+
+.nav-links a:hover, .nav-links button:hover {
+  background: var(--accent);
+  color: white;
+}
+
+/* ===== dropdown ===== */
+.dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #222;
+  padding: 10px 0;
+  border-radius: 8px;
+  min-width: 160px;
+  z-index: 9999;
+
+  list-style: none;
+  margin: 0;                    
+  padding-left: 0;              
+
+  -webkit-box-orient: vertical;              
+
+  -webkit-box-direction: normal;              
+
+      -ms-flex-direction: column;              
+
+          flex-direction: column;
+}
+
+.dropdown-menu.show {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;                
+}
+
+.dropdown-menu a {
+  padding: 10px 15px;
+  color: white;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-menu a:hover {
+  background: var(--accent);
+}
+
+/* ===== mtavari textebi ===== */
+.gradient-text {
+  font-size: 3rem;
+  font-weight: bold;
+  background: -webkit-gradient(linear, left top, right top, from(#ff3c00), color-stop(#ffb347), to(#ff3c00));
+  background: -o-linear-gradient(left, #ff3c00, #ffb347, #ff3c00);
+  background: linear-gradient(90deg, #ff3c00, #ffb347, #ff3c00);
+  background-size: 300% 300%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  -webkit-animation: gradientAnimation 5s ease infinite;
+          animation: gradientAnimation 5s ease infinite;
+  text-align: center;
+  margin: 20px 0;
+}
+
+@-webkit-keyframes gradientAnimation {
+  0% { background-position:0% 50%; }
+  50% { background-position:100% 50%; }
+  100% { background-position:0% 50%; }
+}
+
+@keyframes gradientAnimation {
+  0% { background-position:0% 50%; }
+  50% { background-position:100% 50%; }
+  100% { background-position:0% 50%; }
+}
+
+.slider {
+  width: 100%;
+  max-height: 400px;    
+  min-height: 300px;    
+  overflow: hidden;
+  position: relative;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+
+.slides img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: contain;
+     object-fit: contain;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  -webkit-animation: fadeSlide 15s infinite;
+          animation: fadeSlide 15s infinite; 
+}
+
+.slides img:nth-child(1) { -webkit-animation-delay: 0s; animation-delay: 0s; }
+.slides img:nth-child(2) { -webkit-animation-delay: 3s; animation-delay: 3s; }
+.slides img:nth-child(3) { -webkit-animation-delay: 6s; animation-delay: 6s; }
+.slides img:nth-child(4) { -webkit-animation-delay: 9s; animation-delay: 9s; }
+.slides img:nth-child(5) { -webkit-animation-delay: 12s; animation-delay: 12s; }
+
+@-webkit-keyframes fadeSlide {
+  0%   { opacity: 0; }
+  5%   { opacity: 1; }   
+  20%  { opacity: 1; }   
+  25%  { opacity: 0; }   
+  100% { opacity: 0; }   
+}
+
+@keyframes fadeSlide {
+  0%   { opacity: 0; }
+  5%   { opacity: 1; }   
+  20%  { opacity: 1; }   
+  25%  { opacity: 0; }   
+  100% { opacity: 0; }   
+}
+
+.cards-section { padding: 50px 20px; text-align: center; }
+.cards-section h2 { font-size: 2rem; margin-bottom: 30px; }
+
+.cards-container {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  background: #222;
+  color: white;
+  border-radius: 12px;
+  width: 250px;
+  padding: 15px;
+  -webkit-transition: background 0.3s, -webkit-transform 0.3s;
+  transition: background 0.3s, -webkit-transform 0.3s;
+  -o-transition: transform 0.3s, background 0.3s;
+  transition: transform 0.3s, background 0.3s;
+  transition: transform 0.3s, background 0.3s, -webkit-transform 0.3s;
+  cursor: pointer;
+}
+
+.card:hover {
+  -webkit-transform: translateY(-10px);
+      -ms-transform: translateY(-10px);
+          transform: translateY(-10px);
+  background: var(--accent);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;       
+  -o-object-fit: contain;       
+     object-fit: contain;  
+  border-radius: 8px;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.card h3 { margin: 10px 0 5px 0; }
+.card p { font-size: 0.9rem; }
+
+/* ===== Contact form ===== */
+.contact-content {
+  padding: 50px 20px;
+  max-width: 500px;
+  margin: auto;
+  text-align: center;
+}
+
+.contact-content input,
+.contact-content textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.contact-content button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  background: var(--accent);
+  color: white;
+  font-size: 16px;
+  -webkit-transition: 0.3s;
+  -o-transition: 0.3s;
+  transition: 0.3s;
+}
+
+.contact-content button:hover { background: #ffb347; }
+
+/* footer */
+.footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 25px 15px;
+  margin-top: 50px;
+  font-family: Arial, sans-serif;
+  position: relative; 
+}
+
+.footer::before {
+  content: "";
+  position: absolute;
+  top: 0; 
+  left: 0; 
+  width: 100%; 
+  height: 8px;
+  background: -webkit-gradient(linear, left top, right top, from(#ff3c00), color-stop(#f59919), to(#942300));
+  background: -o-linear-gradient(left, #ff3c00, #f59919, #942300);
+  background: linear-gradient(90deg, #ff3c00, #f59919, #942300);
+}
+
+.footer-credit {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+.footer .ig-icon {
+  width: 20px;
+  vertical-align: middle;
+  margin: 0 5px;
+}
+
+.footer .instagram-link {
+  color: #ff3c00;
+  font-weight: bold;
+  text-decoration: none;
+  -webkit-transition: 0.3s;
+  -o-transition: 0.3s;
+  transition: 0.3s;
+}
+
+.footer .instagram-link:hover {
+  color: #ffb347;
+  -webkit-transform: scale(1.05);
+      -ms-transform: scale(1.05);
+          transform: scale(1.05);
+}
+
+.footer-tagline {
+  font-size: 0.95rem;
+  margin-bottom: 10px;
+  color: #ffa500;
+}
+
+.footer-nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 5px;
+  -webkit-transition: 0.3s;
+  -o-transition: 0.3s;
+  transition: 0.3s;
+}
+
+.footer-nav a:hover {
+  color: #ffb347;
+  text-shadow: 0 0 3px #ff3c00;
+}
+
+/* ===== Burger menu ===== */
+.burger {
+  display: none;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.burger span {
+  width: 30px;
+  height: 4px;
+  background: white;
+  border-radius: 2px;
+  -webkit-transition: 0.3s;
+  -o-transition: 0.3s;
+  transition: 0.3s;
+}
+
+/* ===== RESPONSIVE ===== */
+
+/* stancia */
+@media (max-width: 768px) {
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    background: #111;
+    padding: 20px;
+    border-radius: 12px;
+    display: none;
+  }
+
+  .nav-links.active { display: -webkit-box; display: -ms-flexbox; display: flex; }
+
+  .burger { display: -webkit-box; display: -ms-flexbox; display: flex; }
+
+  .dropdown-menu { position: static; margin-top: 10px; }
+
+  .cards-container { -webkit-box-orient: vertical; -webkit-box-direction: normal; -ms-flex-direction: column; flex-direction: column; -webkit-box-align: center; -ms-flex-align: center; align-items: center; }
+
+  .contact-content { width: 90%; }
+
+  .gradient-text { font-size: 2rem; }
+}
+
+/* Plansheti */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .navbar { padding: 12px 25px; }
+
+  .logo img { width: 40px; }
+
+  .nav-links a, .nav-links button { font-size: 14px; padding: 6px 10px; }
+
+  .gradient-text { font-size: 2.5rem; }
+
+  .cards-container { gap: 15px; }
+
+  .card { width: 220px; }
+}
+
+/* Laptops / Full HD */
+@media (min-width: 1025px) and (max-width: 1920px) {
+  .navbar { padding: 15px 30px; }
+
+  .logo img { width: 31px; }
+
+  .nav-links a, .nav-links button { font-size: 16px; padding: 8px 12px; }
+
+  .gradient-text { font-size: 3rem; }
+
+  .cards-container { gap: 20px; }
+
+  .card { width: 250px; }
+}
+
+/* Large screens (2K / 4K) */
+@media (min-width: 1921px) {
+  .navbar { padding: 20px 80px; }
+
+  .logo img { width: 60px; }
+
+  .nav-links a, .nav-links button { font-size: 18px; padding: 10px 15px; }
+
+  .gradient-text { font-size: 4rem; }
+
+  .cards-container { gap: 25px; }
+
+  .card { width: 300px; }
+
+  .slider { max-height: 600px; }
+}
